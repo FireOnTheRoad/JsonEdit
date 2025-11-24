@@ -1,0 +1,16 @@
+{
+  "name": "json-editor",
+  "version": "1.0.0",
+  "description": "A desktop JSON editor built with Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^28.0.0",
+    "jsoneditor": "^9.10.2"
+  }
+}
