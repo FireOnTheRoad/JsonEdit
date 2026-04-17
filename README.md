@@ -10,7 +10,7 @@
 - 将修改保存回原文件
 
 ## 安装包
-目前只提供Windows平台：[Release](https://github.com/FireOnTheRoad/ChromaCanvas/releases)
+目前只提供Windows平台：[Release](https://github.com/FireOnTheRoad/JsonEdit/releases)
 
 ## 源码运行
 1. 克隆仓库
